@@ -6,7 +6,6 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
@@ -16,6 +15,7 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
  * request payload string
  */
 public class GraphqlTemplate {
+
     private GraphqlTemplate() {
         // Preventing instantiation
     }
@@ -30,8 +30,7 @@ public class GraphqlTemplate {
      * @throws IOException
      */
     public static String parseGraphql(InputStream inputStream, ObjectNode variables) throws IOException {
-        String graphqlFileContent = convertInputStreamToString(inputStream);
-        return convertToGraphqlString(graphqlFileContent, variables);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -44,8 +43,7 @@ public class GraphqlTemplate {
      * @throws IOException
      */
     public static String parseGraphql(File file, ObjectNode variables) throws IOException {
-        String graphqlFileContent = convertInputStreamToString(new FileInputStream(file));
-        return convertToGraphqlString(graphqlFileContent, variables);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private static String convertToGraphqlString(String graphql, ObjectNode variables) throws JsonProcessingException {
